@@ -19,5 +19,5 @@ A complete machine learning pipeline built in Python to predict whether a breast
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YourUsername/Breast-Cancer-Prediction-KNN.git]
+git clone [https://github.com/darshanraj1909-jpg/Breast-Cancer-Prediction--KNN-Classifier.git]
 
